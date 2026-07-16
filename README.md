@@ -1,0 +1,2 @@
+## Acknowledgments
+This project was built following concepts and tutorials from the [Java Masterclass 2025](https://www.udemy.com/course/java-the-complete-java-developer-course) by [Tim Buchalka] on [Udemy](https://www.udemy.com).
